@@ -87,11 +87,17 @@ h1{text-shadow:0 3px 18px #e9b95c44}
 
 @media(max-width:420px){main{padding-top:95px}.message{font-size:15px}.photo-wrap{width:min(100%,330px)}.dancers{font-size:42px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
-</style>
+main{perspective:1400px}.gift-button{transform-style:preserve-3d;perspective:900px}.box-base{transform:translateZ(18px);box-shadow:inset 0 0 22px #ffb8a522,0 24px 35px #0008}.box-lid{transform-style:preserve-3d;box-shadow:inset 0 0 15px #ffd98b33,0 8px 14px #0005}.gift-button:hover{transform:translateY(-7px) rotateX(5deg) rotateY(-5deg)}
+.countdown{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#100a16ef;backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .3s}.countdown.show{opacity:1}.count-number{font:normal clamp(100px,25vw,190px)/1 Georgia;color:#ffe0a0;text-shadow:0 0 18px #f4c66b,0 0 65px #e2a93e;animation:countPop .85s cubic-bezier(.16,1,.3,1) both}.count-label{position:absolute;margin-top:210px;color:#f8e9c9;font:11px Arial,sans-serif;letter-spacing:.35em;text-transform:uppercase}@keyframes countPop{from{opacity:0;transform:scale(.25) rotateX(-35deg)}to{opacity:1;transform:scale(1)}}
+.letter-area{margin:24px auto 0;max-width:430px;perspective:1000px}.envelope-button{position:relative;width:min(100%,330px);height:190px;margin:auto;border:0;background:transparent;cursor:pointer;display:block;filter:drop-shadow(0 18px 18px #0008);transform-style:preserve-3d;transition:transform .35s}.envelope-button:hover{transform:translateY(-5px) rotateX(5deg)}.envelope-back{position:absolute;inset:12px 0 0;background:linear-gradient(145deg,#e8c47b,#b77a37);border-radius:8px;transform:translateZ(-8px)}.envelope-front{position:absolute;inset:48px 0 0;background:linear-gradient(145deg,#fff0c9,#d9b575);clip-path:polygon(0 0,50% 65%,100% 0,100% 100%,0 100%);border-radius:0 0 8px 8px;z-index:3}.envelope-flap{position:absolute;top:12px;left:0;width:100%;height:112px;background:linear-gradient(145deg,#f8dda0,#c99a51);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .75s cubic-bezier(.2,.8,.2,1);z-index:4}.envelope-seal{position:absolute;z-index:5;left:calc(50% - 19px);top:91px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffdf9c,#a51d34 70%);border:2px solid #f6d58a;color:#fff0c5;font-size:18px}.envelope-paper{position:absolute;z-index:2;left:7%;right:7%;top:20px;height:140px;padding:18px 15px;background:linear-gradient(135deg,#fffdf3,#f4e5c6);color:#54243a;border-radius:5px;box-shadow:0 5px 18px #0004;opacity:0;transform:translateY(35px) translateZ(-15px);transition:transform .8s,opacity .5s}.envelope-paper strong{display:block;font:italic 19px Georgia;color:#8f1830;margin-bottom:9px}.envelope-paper span{font:12px/1.6 Arial,sans-serif}.letter-area.open .envelope-flap{transform:rotateX(180deg);z-index:1}.letter-area.open .envelope-paper{opacity:1;transform:translateY(-35px) translateZ(24px)}.letter-area.open .envelope-seal{opacity:0;transition:opacity .2s}.letter-hint{color:#f0d8aa;font:12px Arial,sans-serif;margin:8px 0 0}
+.last-surprise{display:none;margin:22px auto 0;max-width:420px;animation:arrive .8s ease both}.last-surprise.visible{display:block}.last-surprise button{border:1px solid #f3d18a99;background:linear-gradient(135deg,#8f1830,#541426);color:#ffe8b4;padding:13px 23px;border-radius:28px;font:13px Arial,sans-serif;box-shadow:0 8px 25px #0005;cursor:pointer;transition:transform .25s}.last-surprise button:hover{transform:translateY(-3px) scale(1.03)}.last-message{display:none;margin:16px auto 0;padding:20px 16px;max-width:390px;border:1px solid #e9c77b88;border-radius:15px;background:linear-gradient(145deg,#4c1a30,#211323);color:#ffe8b4;font:italic 20px/1.5 Georgia;box-shadow:0 16px 35px #0006;animation:arrive .7s ease both}.last-message.visible{display:block}.card.visible{animation:card3D .95s cubic-bezier(.16,1,.3,1) both}@keyframes card3D{from{opacity:0;transform:rotateX(18deg) translateY(50px) scale(.88)}to{opacity:1;transform:none}}
+.magic-burst{position:fixed;inset:0;pointer-events:none;z-index:15;overflow:hidden}.magic-burst i{position:absolute;left:50%;top:46%;font-style:normal;color:#ffe4a1;text-shadow:0 0 15px #ffd36b;animation:burst 1.3s ease-out forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(260deg) scale(.1);opacity:0}}
+.photo-wrap{transform:rotate(-1deg) rotateY(-3deg);transform-style:preserve-3d;transition:transform .5s,box-shadow .5s}.photo-wrap:hover{transform:rotate(0) rotateY(0) translateY(-4px)}.dance-scene{transform:rotateX(3deg);transform-style:preserve-3d}.dancer{text-shadow:0 12px 15px #0007}
+@media(max-width:420px){.envelope-button{height:170px}.envelope-paper{height:132px}.count-label{margin-top:175px}}</style>
 </head>
 <body>
 <div class="lights" aria-hidden="true" id="lights"></div>
-<div class="snow" aria-hidden="true" id="snow"></div>
+<div class="snow" aria-hidden="true" id="snow"></div><div class="countdown" id="countdown" aria-hidden="true"><div class="count-number" id="countNumber">3</div><div class="count-label">Your surprise is opening</div></div><div class="magic-burst" id="magicBurst" aria-hidden="true"></div>
 
 <main>
   <section class="gift-screen" id="giftScreen">
@@ -100,7 +106,7 @@ h1{text-shadow:0 3px 18px #e9b95c44}
       <span class="box-base"></span><span class="box-lid"></span><span class="bow"></span>
       <span class="tag">For Melan</span>
     </button>
-    <div class="hint">Tap the gift to unwrap your Christmas surprise</div>
+    <div class="hint">Tap the gift to unwrap your Christmas surprise</div><div class="hint" style="margin-top:9px;color:#f2d69b">A LITTLE MAGIC IS WAITING ✦</div>
   </section>
 
   <section class="card" id="card" aria-live="polite">
@@ -121,7 +127,9 @@ h1{text-shadow:0 3px 18px #e9b95c44}
       </div>
       <div class="snow-ground"></div>
     </div>
-    <div class="holiday-confetti" aria-hidden="true">✧　🎁　✦　❄　✦　🎄　✧</div><div class="footer">MADE WITH A LITTLE CHRISTMAS MAGIC ✦</div>
+    <div class="holiday-confetti" aria-hidden="true">✧　🎁　✦　❄　✦　🎄　✧</div>
+<div class="letter-area" id="letterArea"><button class="envelope-button" id="envelopeButton" type="button" aria-label="Open your little Christmas letter"><span class="envelope-back"></span><span class="envelope-paper"><strong>Dear Melan,</strong><span>May this little note bring an extra bit of warmth to your Christmas. I'm glad our paths crossed.</span></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="envelope-seal">✦</span></button><div class="letter-hint" id="letterHint">There's one more little note for you — tap the envelope.</div></div>
+<div class="last-surprise" id="lastSurprise"><button type="button" id="lastButton">One last thing… ✨</button></div><div class="last-message" id="lastMessage">Here's to the beginning of a beautiful friendship. 🎄</div><div class="footer">MADE WITH A LITTLE CHRISTMAS MAGIC ✦</div>
     <button class="replay" id="replayButton" type="button">↻ Replay the surprise</button>
   </section>
 </main>
@@ -167,17 +175,14 @@ function startMusic(){
     musicTimer=setInterval(playBar,520);
   }).catch(()=>{});
 }
-function openGift(){
-  const screen=document.getElementById("giftScreen"),card=document.getElementById("card");
-  if(screen.classList.contains("opening"))return;
-  screen.classList.add("opening");
-  const lid=document.querySelector(".box-lid");lid.style.transform="translate(-8px,-35px) rotate(-28deg)";lid.style.top="-3px";
-  startMusic();
-  setTimeout(()=>{screen.style.display="none";card.classList.add("visible");window.scrollTo({top:0,behavior:"smooth"})},720);
-}
+function burstMagic(){const host=document.getElementById("magicBurst"),symbols=["✦","✧","❄","•","✺"];for(let i=0;i<34;i++){const p=document.createElement("i");p.textContent=symbols[i%symbols.length];p.style.setProperty("--x",(Math.random()*560-280)+"px");p.style.setProperty("--y",(Math.random()*560-280)+"px");p.style.fontSize=(10+Math.random()*18)+"px";p.style.animationDelay=(Math.random()*.18)+"s";host.appendChild(p);setTimeout(()=>p.remove(),1600)}}
+let opening=false;
+function openGift(){const screen=document.getElementById("giftScreen"),card=document.getElementById("card");if(opening||screen.classList.contains("opening"))return;opening=true;startMusic();const overlay=document.getElementById("countdown"),number=document.getElementById("countNumber");overlay.classList.add("show");overlay.setAttribute("aria-hidden","false");let n=3;number.textContent=n;const tick=()=>{n--;if(n>0){number.textContent=n;number.style.animation="none";void number.offsetWidth;number.style.animation="";setTimeout(tick,850)}else{overlay.classList.remove("show");overlay.setAttribute("aria-hidden","true");screen.classList.add("opening");const lid=document.querySelector(".box-lid");lid.style.transform="translate(-8px,-35px) rotate(-28deg)";lid.style.top="-3px";burstMagic();setTimeout(()=>{screen.style.display="none";card.classList.add("visible");document.getElementById("lastSurprise").classList.add("visible");window.scrollTo({top:0,behavior:"smooth"});opening=false},720)}};setTimeout(tick,850)}
 document.getElementById("giftButton").addEventListener("click",openGift);
+document.getElementById("envelopeButton").addEventListener("click",()=>{const area=document.getElementById("letterArea");area.classList.toggle("open");document.getElementById("letterHint").textContent=area.classList.contains("open")?"A little note, just for you. ✨":"There's one more little note for you — tap the envelope.";if(area.classList.contains("open"))burstMagic()});
+document.getElementById("lastButton").addEventListener("click",()=>{document.getElementById("lastMessage").classList.add("visible");document.getElementById("lastSurprise").style.display="none";burstMagic()});
 document.getElementById("replayButton").addEventListener("click",()=>{
-  document.getElementById("card").classList.remove("visible");
+  document.getElementById("card").classList.remove("visible");document.getElementById("letterArea").classList.remove("open");document.getElementById("letterHint").textContent="There's one more little note for you — tap the envelope.";document.getElementById("lastMessage").classList.remove("visible");document.getElementById("lastSurprise").style.display="";document.getElementById("lastSurprise").classList.remove("visible");
   const screen=document.getElementById("giftScreen");screen.style.display="";screen.classList.remove("opening");
   const lid=document.querySelector(".box-lid");lid.style.transform="";lid.style.top="";
   window.scrollTo({top:0,behavior:"smooth"});
